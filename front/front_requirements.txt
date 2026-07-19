@@ -1,0 +1,15 @@
+# Create project (Vite React)
+npm create vite@latest frontend -- --template react
+cd frontend
+
+# Install runtime dependencies
+npm install axios react-router-dom react-hook-form yup @hookform/resolvers
+npm install react-toastify
+npm install @cloudinary/react @cloudinary/url-gen
+
+# Alternatively, install all at once:
+# npm install axios react-router-dom react-hook-form yup @hookform/resolvers react-toastify @cloudinary/react @cloudinary/url-gen
+
+# Notes:
+# - This file lists the npm packages needed to run the frontend.
+# - After installation, run `npm run dev` to start the dev server.

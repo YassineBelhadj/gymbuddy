@@ -1,0 +1,186 @@
+/* ============================================
+   DASHBOARD - STYLES COMPLETS
+   ============================================ */
+
+/* Container principal */
+.dashboard-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* ===== HEADER ===== */
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.dashboard-header-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.dashboard-title {
+    margin: 0;
+    font-size: 24px;
+}
+
+.dashboard-user-info {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 14px;
+    color: #555;
+}
+
+.dashboard-user-name {
+    font-weight: normal;
+}
+
+.dashboard-score {
+    background-color: #FFD700;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.dashboard-role {
+    background-color: #e0e0e0;
+    padding: 2px 8px;
+    border-radius: 12px;
+}
+
+.dashboard-user-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-left: auto;
+}
+
+.dashboard-profile-link,
+.dashboard-edit-link {
+    color: #2196F3;
+    text-decoration: none;
+    padding: 8px 16px;
+    background-color: #e3f2fd;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+.dashboard-profile-link:hover,
+.dashboard-edit-link:hover {
+    background-color: #bbdefb;
+}
+
+/* Bouton déconnexion */
+.logout-btn {
+    padding: 8px 16px;
+    background-color: #f44336;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+.logout-btn:hover {
+    background-color: #d32f2f;
+}
+
+/* Bouton Nouveau post */
+.dashboard-new-post-btn {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.dashboard-new-post-btn:hover {
+    background-color: #45a049;
+}
+
+/* Conteneur des actions (pour aligner les boutons à droite) */
+.dashboard-header-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+/* ===== ONGLETS (TABS) ===== */
+.dashboard-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.dashboard-tab-btn {
+    padding: 8px 16px;
+    background-color: transparent;
+    color: #666;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    border-radius: 20px;
+    transition: all 0.3s;
+}
+
+.dashboard-tab-btn.active {
+    background-color: #2196F3;
+    color: white;
+}
+
+.dashboard-tab-btn:hover {
+    background-color: #f0f0f0;
+}
+
+.dashboard-tab-btn.active:hover {
+    background-color: #1976D2;
+}
+
+/* ===== CONTENU ===== */
+.dashboard-loading {
+    text-align: center;
+    color: #999;
+    font-size: 18px;
+    padding: 40px 0;
+}
+
+.dashboard-error {
+    color: #f44336;
+    text-align: center;
+    padding: 20px;
+    background-color: #ffebee;
+    border-radius: 8px;
+    border-left: 4px solid #f44336;
+}
+
+.dashboard-empty {
+    text-align: center;
+    color: #999;
+    font-size: 18px;
+    padding: 40px 0;
+}
+
+.dashboard-posts {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
